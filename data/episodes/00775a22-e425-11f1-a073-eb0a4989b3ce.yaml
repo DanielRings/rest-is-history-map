@@ -50,11 +50,18 @@ description: 'Why is Captain Cook’s reputation so contentious today? What happ
   Executive Producer: Dom Johnson'
 pub_date: '2026-11-23T00:05:00Z'
 access: public
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [GBR]
+year_start: 1772
+year_end: 1779
+date_precision: era
+kind: historical
+topics:
+  - exploration
+  - pacific voyages
+  - terra australis
+  - captain cook
+historical_figures:
+  - James Cook
+series_id: "the-death-of-captain-cook-2026"
+series_part: 1
 links: {}

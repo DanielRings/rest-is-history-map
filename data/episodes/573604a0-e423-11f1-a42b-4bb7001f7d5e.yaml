@@ -46,11 +46,14 @@ description: 'Which items of clothing were inspired by the Crimean War? Is it th
   Executive Producer: Dom Johnson'
 pub_date: '2026-11-20T00:05:00Z'
 access: members
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
+countries: [GBR, RUS, TUR]
+year_start: 1854
+year_end: 1854
+date_precision: year
+kind: interview
+topics:
+  - crimean war
+  - military fashion
+  - fashion history
 historical_figures: []
 links: {}
