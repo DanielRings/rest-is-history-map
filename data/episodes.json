@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-23T10:03:56.349038Z",
+  "generated_at": "2026-11-30T10:06:24.530302Z",
   "episodes": [
     {
       "guid": "0019841a-dc64-11f1-a8dc-1f3f58763439",
@@ -51,6 +51,36 @@
       "historical_figures": [],
       "links": {},
       "year_anchor": 1211
+    },
+    {
+      "guid": "00775a22-e425-11f1-a073-eb0a4989b3ce",
+      "title": "The Death of Captain Cook: At World’s End (Part 1)",
+      "description": "Why is Captain Cook’s reputation so contentious today? What happened during his second voyage, when attempting to discover the mythical southern continent, Terra Australis? And, would his final voyage drive him mad?\n\n\n\nJoin Dominic and Tom as they discuss Captain Cook’s final adventures, his totemic discoveries along the way, and his descent into insanity before the end…\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-23T00:05:00Z",
+      "access": "public",
+      "countries": [
+        "GBR"
+      ],
+      "year_start": 1772,
+      "year_end": 1779,
+      "date_precision": "era",
+      "kind": "historical",
+      "topics": [
+        "exploration",
+        "pacific voyages",
+        "terra australis",
+        "captain cook"
+      ],
+      "historical_figures": [
+        "James Cook"
+      ],
+      "series_id": "the-death-of-captain-cook-2026",
+      "series_part": 1,
+      "links": {},
+      "series_start": 1772,
+      "series_end": 1779,
+      "series_year_anchor": 1775,
+      "year_anchor": 1775
     },
     {
       "guid": "007dd3b0-6cde-11ed-a560-e3fb9a664318",
@@ -2095,6 +2125,33 @@
       ],
       "links": {},
       "year_anchor": 1981
+    },
+    {
+      "guid": "12d5a0b2-e1ea-11f1-bd43-43991fc3a92c",
+      "title": "The Squire: The Most Important Man in History",
+      "description": "Who was Hubert de Burgh, Lord Cardigan’s extravagant yachting accomplice, before the battle of Balaclava? What earned him the estimable title of ‘the Squire’? And, was he condemned in the wake of the Charge of the Light Brigade…?      \n\n\n\nIn this week’s bonus episode, Tom and Dominic dig deeper into one of the most eccentric figures of the Crimean War: Hubert de Burgh, Lord Cardigan’s flamboyant partner-in-crime. \n\n\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton \n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude \n\nSenior Producer: Callum Hill  \n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-18T00:05:00Z",
+      "access": "members",
+      "countries": [
+        "GBR",
+        "RUS",
+        "TUR"
+      ],
+      "year_start": 1854,
+      "year_end": 1854,
+      "date_precision": "year",
+      "kind": "themed",
+      "topics": [
+        "crimean war",
+        "charge of the light brigade",
+        "lord cardigan"
+      ],
+      "historical_figures": [
+        "Hubert de Burgh",
+        "Lord Cardigan"
+      ],
+      "links": {},
+      "year_anchor": 1854
     },
     {
       "guid": "1324477e-f68a-11ee-aa98-270259181366",
@@ -9319,6 +9376,30 @@
       "historical_figures": [],
       "links": {},
       "year_anchor": 1061
+    },
+    {
+      "guid": "573604a0-e423-11f1-a42b-4bb7001f7d5e",
+      "title": "Crimea: The Most Fashionable War of All Time",
+      "description": "Which items of clothing were inspired by the Crimean War? Is it the war with the most influence on sartorial and tailored fashion? And, what other wars impacted the way both women and men dress?In today’s bonus episode, Tom is joined by editor in chief of The Rake magazine Tom Chamberlin to discuss the links between war and fashion.\n\n\n\nGive The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude\n\nSenior Producer: Callum Hill\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-20T00:05:00Z",
+      "access": "members",
+      "countries": [
+        "GBR",
+        "RUS",
+        "TUR"
+      ],
+      "year_start": 1854,
+      "year_end": 1854,
+      "date_precision": "year",
+      "kind": "interview",
+      "topics": [
+        "crimean war",
+        "military fashion",
+        "fashion history"
+      ],
+      "historical_figures": [],
+      "links": {},
+      "year_anchor": 1854
     },
     {
       "guid": "57f11e0c-b409-11f0-9559-eb6a87702204",
@@ -18041,6 +18122,37 @@
       ],
       "links": {},
       "year_anchor": 1800
+    },
+    {
+      "guid": "a2c4dc82-e425-11f1-a060-abe08c03d1dd",
+      "title": "The Death of Captain Cook: Massacre on the Beach (Part 2)",
+      "description": "What happened when Captain Cook landed on Hawaii? Did he and his men violently attack the indigenous Polynesian people? Was Cook considered a god? And, how was he gruesomely killed…?&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\n\n\n\nJoin Dominic and Tom as they reach the bloody conclusion of Captain Cook’s remarkable life.&nbsp;&nbsp;\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-23T00:10:00Z",
+      "access": "public",
+      "countries": [
+        "GBR",
+        "USA"
+      ],
+      "year_start": 1779,
+      "year_end": 1779,
+      "date_precision": "year",
+      "kind": "historical",
+      "topics": [
+        "exploration",
+        "pacific voyages",
+        "hawaii",
+        "captain cook"
+      ],
+      "historical_figures": [
+        "James Cook"
+      ],
+      "series_id": "the-death-of-captain-cook-2026",
+      "series_part": 2,
+      "links": {},
+      "series_start": 1772,
+      "series_end": 1779,
+      "series_year_anchor": 1775,
+      "year_anchor": 1779
     },
     {
       "guid": "a2f68b32-2403-11ee-a327-3b374e85c69f",
