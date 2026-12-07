@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T10:06:24.530302Z",
+  "generated_at": "2026-12-07T10:04:45.516676Z",
   "episodes": [
     {
       "guid": "0019841a-dc64-11f1-a8dc-1f3f58763439",
@@ -9128,6 +9128,34 @@
       "year_anchor": 1775
     },
     {
+      "guid": "541aad9e-ea5d-11f1-a042-834d3f7747f0",
+      "title": "Age of Extinction: The Strangest Creature of All Time (Part 2)",
+      "description": "Where did dodos originate and live? How did they thrive for so long before being tragically wiped out? And, what did the decline of the dodo teach the Victorians about the reality of extinctions, evolution, and the survival of humanity…?\n\n\n\nJoin Tom and Dominic as they dig up one of the strangest creatures to have ever walked the earth: the dodo; exploring its most famous myths, discussing its discovery, and revealing what the extinction of the dodo can teach us about the disappearance of all animals in the future.&nbsp;\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-30T00:10:00Z",
+      "access": "public",
+      "countries": [
+        "MUS"
+      ],
+      "year_start": 1600,
+      "year_end": 1900,
+      "date_precision": "era",
+      "kind": "historical",
+      "topics": [
+        "dodo",
+        "extinction",
+        "mauritius",
+        "victorian science"
+      ],
+      "historical_figures": [],
+      "series_id": "age-of-extinction-2026",
+      "series_part": 2,
+      "links": {},
+      "series_start": -10000,
+      "series_end": 1900,
+      "series_year_anchor": -4050,
+      "year_anchor": 1750
+    },
+    {
       "guid": "54346a4c-cc1d-11ee-887e-f79911bde388",
       "title": "Ancient Carthage: Rise of a Superpower (Part 2)",
       "description": "“An aristocratic republic, secret and well-ordered, where individuals are subject to the harsh laws of the austere and disciplined rich…”\nThe mysterious, wealthy and glamorous city of Carthage flourished between the ninth and second centuries BC, becoming one of the greatest naval and mercantile powers in the world. By the sixth century BC the Carthaginians were a force to be reckoned with, holding off assaults from various Greek rivals, and starting to colonise larger parts of the Mediterranean. Where once there had been a barren wasteland, now stood glittering villas and temples, bustling marketplaces, and vast walls stretching down to the sea. Yet Carthage also had a reputation for violence and cruelty. Bloody human offerings were made to the gods, with hundreds of Carthaginian children cast into the flames, whilst crucifixion was often inflicted on generals who fell short of Carthage’s exacting standards…\nJoin Tom and Dominic as they explore the extraordinary rise of Carthage, a city of blazing innovation and sinister mystique. By the third century BC it seemed that no power could ever rival it. But little did the Carthaginians know that another city, a minnow from an Italian backwater, was on the rise. A city that may even one day challenge her supremacy: Rome.\n\n\n\n*The Rest Is History LIVE in 2024*\n\nTom and Dominic are back onstage this summer, at Hampton Court Palace in London! \n\nBuy your tickets here: therestishistory.com\n\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nProducer: Theo Young-Smith\n\nAssistant Producer: Tabby Syrett\n\nExecutive Producers: Jack Davenport + Tony Pastor",
@@ -10788,6 +10816,36 @@
       ],
       "links": {},
       "year_anchor": 1
+    },
+    {
+      "guid": "63044780-ea5c-11f1-8a83-cf0d495f4d76",
+      "title": "Age of Extinction: The Last Beast of the Ice Age (Part 1)",
+      "description": "Did humans drive mammoths and other Ice Age giants to extinction? What did medieval people think they were? And, who was Eugene Pfizenmayer, the man determined to find them?&nbsp;&nbsp;\n\n\n\nJoin Tom and Dominic as they travel all the way back to the Ice Age to explore the history of mammoths, the hazardous mission to discover them, the origins of humans, and the Great Dying perpetrated by the most invasive species on earth.&nbsp;\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-30T00:05:00Z",
+      "access": "public",
+      "countries": [
+        "RUS"
+      ],
+      "year_start": -10000,
+      "year_end": 1902,
+      "date_precision": "era",
+      "kind": "historical",
+      "topics": [
+        "mammoths",
+        "ice age extinction",
+        "siberia",
+        "paleontology"
+      ],
+      "historical_figures": [
+        "Eugene Pfizenmayer"
+      ],
+      "series_id": "age-of-extinction-2026",
+      "series_part": 1,
+      "links": {},
+      "series_start": -10000,
+      "series_end": 1900,
+      "series_year_anchor": -4050,
+      "year_anchor": -4049
     },
     {
       "guid": "63092382-3452-11ed-b39e-37264f529bc0",
@@ -27674,6 +27732,29 @@
       ],
       "links": {},
       "year_anchor": 405
+    },
+    {
+      "guid": "fea743ee-e819-11f1-8b9e-ebc03c2d84f6",
+      "title": "Is Captain Cook History’s Greatest Explorer?",
+      "description": "Was Captain Cook a blood-soaked and murderous explorer, or fundamentally admirable? Is he the greatest explorer of all time? And, which myths about Captain Cook are far from true…?\n\n\n\nIn this week’s bonus episode, Dominic and Tom answer some fascinating historical questions, delving deeper into Captain Cook’s contentious legacy, and much more.&nbsp;\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-11-25T00:05:00Z",
+      "access": "members",
+      "countries": [],
+      "year_start": 1728,
+      "year_end": 1779,
+      "date_precision": "century",
+      "kind": "themed",
+      "topics": [
+        "captain cook",
+        "exploration",
+        "legacy",
+        "myths"
+      ],
+      "historical_figures": [
+        "Captain Cook"
+      ],
+      "links": {},
+      "year_anchor": 1753
     },
     {
       "guid": "feb44f8a-0ee0-11f0-acfc-77eadebc3cf0",
