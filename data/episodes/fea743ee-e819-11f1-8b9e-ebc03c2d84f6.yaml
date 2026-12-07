@@ -49,10 +49,15 @@ description: 'Was Captain Cook a blood-soaked and murderous explorer, or fundame
 pub_date: '2026-11-25T00:05:00Z'
 access: members
 countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+year_start: 1728
+year_end: 1779
+date_precision: century
+kind: themed
+topics:
+- captain cook
+- exploration
+- legacy
+- myths
+historical_figures:
+- Captain Cook
 links: {}

@@ -53,11 +53,18 @@ description: 'Did humans drive mammoths and other Ice Age giants to extinction? 
   Executive Producer: Dom Johnson'
 pub_date: '2026-11-30T00:05:00Z'
 access: public
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [RUS]
+year_start: -10000
+year_end: 1902
+date_precision: era
+kind: historical
+topics:
+- mammoths
+- ice age extinction
+- siberia
+- paleontology
+historical_figures:
+- Eugene Pfizenmayer
+series_id: "age-of-extinction-2026"
+series_part: 1
 links: {}
