@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T10:04:45.516676Z",
+  "generated_at": "2026-12-14T10:04:45.277033Z",
   "episodes": [
     {
       "guid": "0019841a-dc64-11f1-a8dc-1f3f58763439",
@@ -2531,6 +2531,36 @@
       "year_anchor": 1965
     },
     {
+      "guid": "16fc835c-ef2a-11f1-a47a-cb8ace8e8b7d",
+      "title": "Watergate: The Most Disastrous Burglary In History (Part 2)",
+      "description": "Who were the characters at the heart of the Watergate scandal? How was the second attempt to break-into the Democrat headquarters discovered? And, how was the scandal gradually exposed in the wake of Nixon’s greatest victory?&nbsp;\n\n\n\nJoin Dominic and Tom as they discuss the discovery of the Watergate scandal following Nixon’s efforts to spy on his Democrat rivals.&nbsp;&nbsp;\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-06T00:10:00Z",
+      "access": "public",
+      "countries": [
+        "USA"
+      ],
+      "year_start": 1972,
+      "year_end": 1972,
+      "date_precision": "year",
+      "kind": "historical",
+      "topics": [
+        "watergate",
+        "watergate break-in",
+        "political scandal",
+        "nixon reelection"
+      ],
+      "historical_figures": [
+        "Richard Nixon"
+      ],
+      "series_id": "watergate-2026",
+      "series_part": 2,
+      "links": {},
+      "series_start": 1946,
+      "series_end": 1974,
+      "series_year_anchor": 1960,
+      "year_anchor": 1972
+    },
+    {
       "guid": "172b9b18-3b4e-11ed-bd44-4f70e8bba1ca",
       "title": "Marilyn Monroe",
       "description": "Actress, singer, model and sex symbol Marilyn Monroe has long been associated with old school Hollywood glamour and American pop culture. But why is she worth studying historically? Join Tom and Dominic as they discuss Marilyn's relationship to the Mafia, JFK, the Korean War and her persisting relevance today.\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\nEmail: restishistorypod@gmail.com",
@@ -3892,6 +3922,38 @@
       "historical_figures": [],
       "links": {},
       "year_anchor": 183
+    },
+    {
+      "guid": "24c6f832-ef34-11f1-a08d-3f715904e74c",
+      "title": "Watergate: The Cover-Up Unravels (Part 3)",
+      "description": "Why did Vice President Spiro Agnew’s sudden confession of bribery and tax fraud serve as Nixon’s best insurance policy against impeachment? How did White House counsel John Dean turn from Nixon’s fixer into the ultimate backstabber? And, how did Nixon’s desperate televised promise of \"no whitewash at the White House\" end up describing his sealed fate?\n\n\n\nJoin Dominic and Tom as they dive deeper into the secrets and plots of Nixon’s Watergate scandal.\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-06T00:15:00Z",
+      "access": "public",
+      "countries": [
+        "USA"
+      ],
+      "year_start": 1973,
+      "year_end": 1973,
+      "date_precision": "year",
+      "kind": "historical",
+      "topics": [
+        "watergate",
+        "cover-up",
+        "white house scandal",
+        "political corruption"
+      ],
+      "historical_figures": [
+        "Richard Nixon",
+        "Spiro Agnew",
+        "John Dean"
+      ],
+      "series_id": "watergate-2026",
+      "series_part": 3,
+      "links": {},
+      "series_start": 1946,
+      "series_end": 1974,
+      "series_year_anchor": 1960,
+      "year_anchor": 1973
     },
     {
       "guid": "24e9e528-7127-11ef-8805-f7e86058edc6",
@@ -5420,6 +5482,27 @@
       "series_end": 1555,
       "series_year_anchor": 1519,
       "year_anchor": 1502
+    },
+    {
+      "guid": "309e0a50-ecd3-11f1-a4a1-4ba8450566e5",
+      "title": "Extinction: Survival of the Fittest",
+      "description": "Which animals emerged victorious out of the evolutionary process? What species evolved into a mere shadow of their powerful predecessors? And, is human expansion the main cause they are embattled?\n\nIn today’s bonus episode, Tom is joined by author and professor Kyle Harper, to discuss why some members of the animal kingdom evolve to thrive and survive, but others are condemned to extinction.&nbsp;\n\n\n\nGive The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more._______\n\n\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude\n\nSenior Producer: Callum Hill\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-02T00:05:00Z",
+      "access": "members",
+      "countries": [],
+      "year_start": -10000,
+      "year_end": 2026,
+      "date_precision": "era",
+      "kind": "interview",
+      "topics": [
+        "extinction",
+        "evolution",
+        "natural history",
+        "human impact on nature"
+      ],
+      "historical_figures": [],
+      "links": {},
+      "year_anchor": -3987
     },
     {
       "guid": "30a9f052-b230-11ef-ab30-ab9fba880ce5",
@@ -8608,6 +8691,36 @@
       "series_end": 1970,
       "series_year_anchor": 1965,
       "year_anchor": 1965
+    },
+    {
+      "guid": "4e68f7a6-ef0e-11f1-9e46-bf5f519c457d",
+      "title": "Watergate: The Rise of Richard Nixon (Part 1)",
+      "description": "Where did Richard Nixon come from and what impact did this have on his Presidency? How did the approaching election and the paranoia of Nixon’s White House inspire the mad schemes that culminated in the Watergate scandal? And, how did the early attempts to break into the Democrat headquarters unfold?\n\n\n\nJoin Dominic and Tom as they launch into the most shocking political scandals of American history: Watergate.&nbsp;\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-06T00:05:00Z",
+      "access": "public",
+      "countries": [
+        "USA"
+      ],
+      "year_start": 1946,
+      "year_end": 1972,
+      "date_precision": "century",
+      "kind": "historical",
+      "topics": [
+        "watergate",
+        "richard nixon",
+        "us presidential politics",
+        "political scandal"
+      ],
+      "historical_figures": [
+        "Richard Nixon"
+      ],
+      "series_id": "watergate-2026",
+      "series_part": 1,
+      "links": {},
+      "series_start": 1946,
+      "series_end": 1974,
+      "series_year_anchor": 1960,
+      "year_anchor": 1959
     },
     {
       "guid": "4ebbc3f4-6cbe-11ed-bf14-1b2f57b983e1",
@@ -25345,6 +25458,36 @@
       ],
       "links": {},
       "year_anchor": -41
+    },
+    {
+      "guid": "e8d96656-ef34-11f1-8c0e-7f8a73ccea91",
+      "title": "Watergate: Nixon’s Downfall (Part 4)",
+      "description": "Why was President Richard Nixon’s resignation on the 8th of August 1974 such a landmark moment in the history of America? What finally left Nixon with no choice but to resign after holding on for so long? And, what did he do about the White House recordings in which he alluded to his crimes….?\n\n\n\nJoin Dominic and Tom as they conclude the agonising, unbelievable saga of Richard Nixon’s greatest disgrace, as they unfold the aftermath and consequences of the Watergate scandal.\n\n\n\n⁠Give The Rest Is History Club this Christmas + free T-shirt! Treat yourself or a fellow fan to a membership: bonus episodes, ad-free listening, early access to series, newsletters, and more⁠.\n\n\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-06T00:20:00Z",
+      "access": "public",
+      "countries": [
+        "USA"
+      ],
+      "year_start": 1974,
+      "year_end": 1974,
+      "date_precision": "year",
+      "kind": "historical",
+      "topics": [
+        "watergate",
+        "nixon resignation",
+        "presidential downfall",
+        "us politics"
+      ],
+      "historical_figures": [
+        "Richard Nixon"
+      ],
+      "series_id": "watergate-2026",
+      "series_part": 4,
+      "links": {},
+      "series_start": 1946,
+      "series_end": 1974,
+      "series_year_anchor": 1960,
+      "year_anchor": 1974
     },
     {
       "guid": "e97f0740-10f3-11ef-931c-470a49b669cd",

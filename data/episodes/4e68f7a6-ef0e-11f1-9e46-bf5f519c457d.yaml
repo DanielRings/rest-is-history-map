@@ -51,11 +51,18 @@ description: 'Where did Richard Nixon come from and what impact did this have on
   Executive Producer: Dom Johnson'
 pub_date: '2026-12-06T00:05:00Z'
 access: public
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [USA]
+year_start: 1946
+year_end: 1972
+date_precision: century
+kind: historical
+topics:
+  - watergate
+  - richard nixon
+  - us presidential politics
+  - political scandal
+historical_figures:
+  - Richard Nixon
+series_id: "watergate-2026"
+series_part: 1
 links: {}
