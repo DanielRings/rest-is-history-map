@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T10:04:45.277033Z",
+  "generated_at": "2026-12-21T10:04:42.222400Z",
   "episodes": [
     {
       "guid": "0019841a-dc64-11f1-a8dc-1f3f58763439",
@@ -563,6 +563,38 @@
       "series_end": 1798,
       "series_year_anchor": 1778,
       "year_anchor": 1797
+    },
+    {
+      "guid": "03cf9260-f312-11f1-8030-63dcd57e8377",
+      "title": "The Vietnam War: Nixon's Madman Theory (Part 2)",
+      "description": "“North Vietnam cannot defeat or humiliate the United States. Only Americans can do that.”&nbsp;\n\n\n\nWho was Henry Kissinger, Richard Nixon’s National Security Advisor, partner in crime, and ideological rival? How was the President aiming for an 'honourable peace’? And, how were the Nixon Doctrine and Vietnamization going to put a stop to this bloody and violent war?&nbsp;\n\n\n\nIn today’s special bonus episode, Dominic is again joined by professor and author Andrew Preston, to analyse the first steps of Nixon’s plan in Vietnam.&nbsp;\n\n\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-09T00:10:00Z",
+      "access": "members",
+      "countries": [
+        "USA",
+        "VNM"
+      ],
+      "year_start": 1969,
+      "year_end": 1970,
+      "date_precision": "decade",
+      "kind": "interview",
+      "topics": [
+        "vietnam war",
+        "richard nixon",
+        "henry kissinger",
+        "vietnamization"
+      ],
+      "historical_figures": [
+        "Richard Nixon",
+        "Henry Kissinger"
+      ],
+      "series_id": "the-vietnam-war-2026",
+      "series_part": 2,
+      "links": {},
+      "series_start": 1942,
+      "series_end": 1970,
+      "series_year_anchor": 1956,
+      "year_anchor": 1969
     },
     {
       "guid": "03d941be-d7e2-11ee-a209-cbc2d7ab0e97",
@@ -16103,6 +16135,39 @@
       ],
       "links": {},
       "year_anchor": 76
+    },
+    {
+      "guid": "9268b460-f31d-11f1-8c33-3be4c24e2d89",
+      "title": "The Vietnam War: How America Walked Into Disaster (Part 1)",
+      "description": "How did Richard Nixon’s background as supply officer in the Pacific theatre influence the start of his political career and his term as Vice President under Dwight D. Eisenhower? What was his secret plan to end the Vietnam War and did it ever even exist? And, how did the Battle of Dien Bien Phu set a precedent for the war's outcome?\n\n\n\nIn today’s special episode, Dominic is joined by professor, author, and friend of the show Andrew Preston, to launch into a new members’ only miniseries, dissecting Richard Nixon’s role in the Vietnam War.\n\n_______\n\nTwitter:\n\n@TheRestHistory\n\n@holland_tom\n\n@dcsandbrook\n\n\n\nVideo Editors: Jack Meek, Harry Swan + Adam Thornton&nbsp;\n\nSocial Producer: Harry Balden\n\nProducers: Tabby Syrett & Aaliyah Akude&nbsp;\n\nSenior Producer: Callum Hill&nbsp;&nbsp;\n\nExecutive Producer: Dom Johnson",
+      "pub_date": "2026-12-09T00:05:00Z",
+      "access": "members",
+      "countries": [
+        "USA",
+        "VNM",
+        "FRA"
+      ],
+      "year_start": 1942,
+      "year_end": 1968,
+      "date_precision": "century",
+      "kind": "interview",
+      "topics": [
+        "vietnam war",
+        "richard nixon",
+        "dien bien phu",
+        "cold war"
+      ],
+      "historical_figures": [
+        "Richard Nixon",
+        "Dwight D. Eisenhower"
+      ],
+      "series_id": "the-vietnam-war-2026",
+      "series_part": 1,
+      "links": {},
+      "series_start": 1942,
+      "series_end": 1970,
+      "series_year_anchor": 1956,
+      "year_anchor": 1955
     },
     {
       "guid": "92b4c986-3a5d-11ed-9330-0766f4463f53",
