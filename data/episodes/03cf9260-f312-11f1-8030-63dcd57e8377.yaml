@@ -52,11 +52,19 @@ description: '“North Vietnam cannot defeat or humiliate the United States. Onl
   Executive Producer: Dom Johnson'
 pub_date: '2026-12-09T00:10:00Z'
 access: members
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [USA, VNM]
+year_start: 1969
+year_end: 1970
+date_precision: decade
+kind: interview
+topics:
+  - vietnam war
+  - richard nixon
+  - henry kissinger
+  - vietnamization
+historical_figures:
+  - Richard Nixon
+  - Henry Kissinger
+series_id: "the-vietnam-war-2026"
+series_part: 2
 links: {}
