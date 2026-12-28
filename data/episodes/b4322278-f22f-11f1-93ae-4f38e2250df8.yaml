@@ -53,11 +53,18 @@ description: 'How did the ghosts of Charles Dickens’ own past inspire his mast
   Executive Producer: Dom Johnson'
 pub_date: '2026-12-20T00:10:00Z'
 access: public
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [GBR]
+year_start: 1843
+year_end: 1843
+date_precision: year
+kind: historical
+topics:
+  - charles dickens
+  - a christmas carol
+  - victorian christmas
+  - christmas traditions
+historical_figures:
+  - Charles Dickens
+series_id: "dickens-2026"
+series_part: 2
 links: {}

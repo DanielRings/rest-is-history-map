@@ -12,11 +12,19 @@ description: "Who was the real Oliver Twist, and how did Dickens’ experiences 
   \nExecutive Producer: Dom Johnson"
 pub_date: '2026-12-20T00:15:00Z'
 access: public
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [GBR]
+year_start: 1837
+year_end: 1839
+date_precision: decade
+kind: historical
+topics:
+  - charles dickens
+  - oliver twist
+  - victorian poverty
+  - political reform
+historical_figures:
+  - Charles Dickens
+  - Queen Victoria
+series_id: "dickens-2026"
+series_part: 3
 links: {}

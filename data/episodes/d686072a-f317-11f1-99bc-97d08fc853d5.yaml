@@ -61,11 +61,18 @@ description: '"If when the chips are down, the world''s most powerful nation, th
   Executive Producer: Dom Johnson'
 pub_date: '2026-12-16T00:05:00Z'
 access: members
-countries: []
-year_start: null
-year_end: null
-date_precision: null
-kind: null
-topics: []
-historical_figures: []
+countries: [USA, VNM, KHM, LAO]
+year_start: 1970
+year_end: 1970
+date_precision: year
+kind: interview
+topics:
+  - vietnam war
+  - cambodia invasion
+  - kent state killings
+  - antiwar movement
+historical_figures:
+  - Richard Nixon
+series_id: "the-vietnam-war-2026"
+series_part: 3
 links: {}
